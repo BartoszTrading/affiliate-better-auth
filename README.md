@@ -1,3 +1,5 @@
+
+
 # affiliate-better-auth
 
 A tiny affiliate/referral plugin for Better Auth.
@@ -52,6 +54,6 @@ When a new user is created while an `affiliate` cookie is present, the plugin re
 
 ## Notes
 
-- Peer dependency: `better-auth` (see package.json for supported versions)
+- Peer dependency: `better-auth` `^1.3.0` (see package.json for supported versions)
 - Cookie name: `affiliate`
 - Codes are short random strings generated server-side.
